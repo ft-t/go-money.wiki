@@ -9,5 +9,13 @@ The main components are:
 * Scripts: [gopher-lua](https://github.com/yuin/gopher-lua)
 * Reporting and alerting: [Grafana](https://github.com/grafana/grafana)
 
+## Docker images
 
-Client libraries: [https://buf.build/xskydev/go-money-pb/sdks/main:connectrpc/go](https://buf.build/xskydev/go-money-pb/sdks/main:connectrpc/go)
+Docker images are hosted under github repository (https://github.com/orgs/ft-t/packages?repo_name=go-money)[https://github.com/orgs/ft-t/packages?repo_name=go-money)
+
+* [go-money-full](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-full) - contains both backend and frontend (served as static files via golang HTTP server)
+* [go-money-server](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-server) - contains backend only 
+
+## Client libraries
+
+[https://buf.build/xskydev/go-money-pb/sdks/main:connectrpc/go](https://buf.build/xskydev/go-money-pb/sdks/main:connectrpc/go)
