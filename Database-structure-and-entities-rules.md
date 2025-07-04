@@ -64,3 +64,14 @@ const (
 * destination_amount - optional, can be set if "foreign currency" is set, <= 0
 * destination_account_id - always null
 * destination_amount_in_base_currency - optional, can be set if "foreign currency" is set, <= 0
+
+### Transfer between accounts
+* source_currency - always set
+* source_amount - always <= 0 (for example -121.52)
+* source_account_id - always set
+* source_amount_in_base_currency - always set according to currency rate (<=0)
+---
+* destination_currency - always set
+* destination_amount - always >= 0
+* destination_account_id - always set
+* destination_amount_in_base_currency - always set according to currency rate (>= 0)
