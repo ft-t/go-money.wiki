@@ -7,7 +7,7 @@ An example docker-compose.yaml file is hosted under the "compose" folder of the 
 [Compose](https://github.com/ft-t/go-money/tree/master/compose)
 
 1. You will need to copy `.env.example` to `.env` and adjust it according to your environment.
-2. By default `.env` file contains a reference to the latest tag, but you can use fetch a specific tag version from [Repository](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-full)
+2. By default `.env` file contains a reference to the `latest` tag, but you can use fetch a specific tag version from [Repository](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-full)
 
 
 **Please make sure to change `GRAFANA_ADMIN_PASSWORD` and `DB_PASSWORD` to your values.**
