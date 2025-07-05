@@ -1,7 +1,5 @@
 ## Transactions
 
-## `transactions` Table
-
 The `transactions` table stores all financial transaction data.
 
 ### Schema Definition
@@ -11,7 +9,7 @@ The `transactions` table stores all financial transaction data.
 | `id`                                 | `bigserial` | Unique primary key for the transaction. |
 | `source_amount`                      | `numeric`   | Amount from the source account (in `source_currency`). |
 | `source_currency`                    | `text`      | Currency code (e.g., USD, EUR) of the source amount. **Required (can be empty string).** |
-| `destination_amount`                 | `numeric`   | Amount to the destination account (in `destination_currency`). In case of Withdrawal can foreign_amount |
+| `destination_amount`                 | `numeric`   | Amount to the destination account (in `destination_currency`). In case of Withdrawal, can foreign_amount |
 | `destination_currency`               | `text`      | Currency code of the destination amount. **Required (can be empty string).** |
 | `source_account_id`                  | `integer`   | Reference to the source account ID (nullable). |
 | `destination_account_id`             | `integer`   | Reference to the destination account ID (nullable). |
@@ -75,3 +73,14 @@ const (
 * destination_amount - always >= 0
 * destination_account_id - always set
 * destination_amount_in_base_currency - always set according to currency rate (>= 0)
+
+## DailyStat
+
+The `daily_stat` table stores account balance at a specific point in time (daily) in the account currency.
+
+### Schema Definition
+| Field      | Type                | DB Tag          | Description |
+|------------|---------------------|------------------|-------------|
+| `account_id` | `int32`            | `primaryKey`     | Unique identifier for the account. Combined with `Date` as the composite primary key. |
+| `date`     | `date`         | `primaryKey`     | The date the stat is recorded for. Part of the composite primary key. |
+| `amount`   | `decimal`   | *(none)*         | Aggregated amount/value for that account on the given day. Can be positive or negative. value is in account currency |
