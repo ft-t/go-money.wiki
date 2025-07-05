@@ -13,6 +13,7 @@ An example docker-compose.yaml file is hosted under the "compose" folder of the 
     2. Grafana is also exposed on 127.0.0.1 and port `GRAFANA_PORT` = 3000
 
 4. Your instance by default will be exposed on port :80 (HTTP) via Traefik, if you need to adjust that, you can change `PUBLIC_PORT` to any other port
+5. run ```docker compose up -d```
 
 **Please make sure to change `GRAFANA_ADMIN_PASSWORD` and `DB_PASSWORD` to your values.**
 
