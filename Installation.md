@@ -15,7 +15,7 @@ An example [`docker-compose.yaml`](https://github.com/ft-t/go-money/tree/master/
 git clone https://github.com/ft-t/go-money
 cd go-money/compose/
 cp .env.example .env
-<configure your instance, refer to configuration section>
+<configure your instance, refer to configuration section> (nano\vi .env)
 docker compose up -d
 ```
 
