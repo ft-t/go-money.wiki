@@ -15,6 +15,9 @@ An example docker-compose.yaml file is hosted under the "compose" folder of the 
 ## Architecture and components overview
 [https://github.com/ft-t/go-money/wiki/Architecture](https://github.com/ft-t/go-money/wiki/Architecture)
 
+## Security
+Please check security guide [https://github.com/ft-t/go-money/wiki/Security](https://github.com/ft-t/go-money/wiki/Security)
+
 ## Advanced configuration
 
 A list of all environment variables can be extracted from Go configuration structure [Struct](https://github.com/ft-t/go-money/blob/master/pkg/configuration/types.go#L6)
