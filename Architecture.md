@@ -18,6 +18,7 @@ Docker images are hosted under github repository [https://github.com/orgs/ft-t/p
 
 ## Traefik
 Traefik is used as the default router for api\ui and grafana.
+
 Please refer to https://github.com/ft-t/go-money/wiki/Security#cloudflare-zero-trust for more details
 
 ## Client libraries
