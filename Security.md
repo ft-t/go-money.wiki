@@ -8,5 +8,5 @@ Currently, Go Money itself does not support SSO or 2FA. **I strongly suggest usi
 ### Cloudflare Zero Trust
 [Cloudflare Zero Trust](https://www.cloudflare.com/zero-trust/solutions/) is free and easy to set up and configure. You can implement zero-trust authentication for your API/UI and Grafana domains to enhance security.
 
-## Persistance JWT tokens
-Currently that feature is not yet implemented, but will be done in future releases. Ref task
+## Persistent JWT tokens
+Currently, this feature is not yet implemented, but it will be included in future releases. Ref task [https://github.com/ft-t/go-money/issues/30](https://github.com/ft-t/go-money/issues/30)
