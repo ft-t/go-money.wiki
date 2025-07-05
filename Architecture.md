@@ -11,13 +11,14 @@ The main components are:
 
 ## Docker images
 
-Docker images are hosted under github repository (https://github.com/orgs/ft-t/packages?repo_name=go-money)[https://github.com/orgs/ft-t/packages?repo_name=go-money)
+Docker images are hosted under github repository [https://github.com/orgs/ft-t/packages?repo_name=go-money](https://github.com/orgs/ft-t/packages?repo_name=go-money)
 
 * [go-money-full](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-full) - contains both backend and frontend (served as static files via golang HTTP server)
 * [go-money-server](https://github.com/ft-t/go-money/pkgs/container/go-money%2Fgo-money-server) - contains backend only 
 
 ## Traefik
-Traefik is used as the default router
+Traefik is used as the default router for api\ui and grafana.
+Please refer to https://github.com/ft-t/go-money/wiki/Security#cloudflare-zero-trust for more details
 
 ## Client libraries
 
